@@ -41,6 +41,7 @@
 % Project resources folder
 resources/project
 
-README.md
 工具箱图像.jpg
 deploymentLog.html
+
+% FileExchange要求README，不能忽略
